@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1160" viewBox="0 0 1700 1160" role="img">
+<title>FreshClean — схема базы данных</title><rect width="100%" height="100%" fill="#f4f7fb"/>
+<text x="44" y="55.90" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="34" fill="#172b45" font-weight="700">FreshClean — схема базы данных</text>
+<text x="45" y="86.65" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" fill="#50647c">Таблицы SQLite, типы полей и логические связи по номеру телефона</text>
+<polyline points="640,230 560,230 560,480 480,480" fill="none" stroke="#285da8" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polyline points="560,480 560,549 640,549" fill="none" stroke="#285da8" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<polyline points="1040,230 1125,230 1125,815 1190,815" fill="none" stroke="#285da8" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="600" y="216.60" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" fill="#285da8" font-weight="700">1</text>
+<text x="520" y="465.60" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" fill="#285da8" font-weight="700">0..1</text>
+<text x="600" y="534.60" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" fill="#285da8" font-weight="700">0..*</text>
+<text x="1080" y="216.60" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" fill="#285da8" font-weight="700">1</text>
+<text x="1158" y="800.60" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="16" fill="#285da8" font-weight="700">0..*</text>
+<rect x="640" y="145" width="400" height="138" rx="8" fill="#ffffff" stroke="#c8d4e2" stroke-width="2"/>
+<rect x="640" y="145" width="400" height="38" rx="8" fill="#e8f0fd" stroke="#c8d4e2" stroke-width="1"/>
+<text x="654" y="171.35" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="21" fill="#172b45" font-weight="700">credentials</text>
+<text x="654" y="204.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c" font-weight="700">Поле</text>
+<text x="872.0" y="204.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c" font-weight="700">Тип</text>
+<text x="1027" y="204.25" text-anchor="end" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c" font-weight="700">Ключ / условие</text>
+<polyline points="641,215 1039,215" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="654" y="237.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">phone</text>
+<text x="872.0" y="237.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT</text>
+<text x="1027" y="237.25" text-anchor="end" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#285da8" font-weight="700">PK</text>
+<polyline points="641,249 1039,249" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="654" y="271.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">password_hash</text>
+<text x="872.0" y="271.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT</text>
+<rect x="55" y="395" width="425" height="206" rx="8" fill="#ffffff" stroke="#c8d4e2" stroke-width="2"/>
+<rect x="55" y="395" width="425" height="38" rx="8" fill="#e5f4ed" stroke="#c8d4e2" stroke-width="1"/>
+<text x="69" y="421.35" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="21" fill="#172b45" font-weight="700">profiles</text>
+<text x="69" y="454.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c" font-weight="700">Поле</text>
+<text x="301.5" y="454.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c" font-weight="700">Тип</text>
+<text x="467" y="454.25" text-anchor="end" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c" font-weight="700">Ключ / условие</text>
+<polyline points="56,465 479,465" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="69" y="487.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">phone</text>
+<text x="301.5" y="487.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT</text>
+<text x="467" y="487.25" text-anchor="end" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#285da8" font-weight="700">PK</text>
+<polyline points="56,499 479,499" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="69" y="521.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">name</text>
+<text x="301.5" y="521.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT</text>
+<polyline points="56,533 479,533" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="69" y="555.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">email</text>
+<text x="301.5" y="555.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT</text>
+<polyline points="56,567 479,567" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="69" y="589.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">addresses</text>
+<text x="301.5" y="589.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT · JSON</text>
+<rect x="640" y="430" width="400" height="172" rx="8" fill="#ffffff" stroke="#c8d4e2" stroke-width="2"/>
+<rect x="640" y="430" width="400" height="38" rx="8" fill="#e8f0fd" stroke="#c8d4e2" stroke-width="1"/>
+<text x="654" y="456.35" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="21" fill="#172b45" font-weight="700">sessions</text>
+<text x="654" y="489.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c" font-weight="700">Поле</text>
+<text x="872.0" y="489.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c" font-weight="700">Тип</text>
+<text x="1027" y="489.25" text-anchor="end" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c" font-weight="700">Ключ / условие</text>
+<polyline points="641,500 1039,500" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="654" y="522.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">token_hash</text>
+<text x="872.0" y="522.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT</text>
+<text x="1027" y="522.25" text-anchor="end" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#285da8" font-weight="700">PK</text>
+<polyline points="641,534 1039,534" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="654" y="556.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">phone</text>
+<text x="872.0" y="556.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT</text>
+<polyline points="641,568 1039,568" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="654" y="590.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">expires</text>
+<text x="872.0" y="590.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">INTEGER</text>
+<rect x="1190" y="390" width="455" height="512" rx="8" fill="#ffffff" stroke="#c8d4e2" stroke-width="2"/>
+<rect x="1190" y="390" width="455" height="38" rx="8" fill="#e5f4ed" stroke="#c8d4e2" stroke-width="1"/>
+<text x="1204" y="416.35" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="21" fill="#172b45" font-weight="700">orders</text>
+<text x="1204" y="449.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c" font-weight="700">Поле</text>
+<text x="1453.9" y="449.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c" font-weight="700">Тип</text>
+<text x="1632" y="449.25" text-anchor="end" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c" font-weight="700">Ключ / условие</text>
+<polyline points="1191,460 1644,460" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="1204" y="482.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">code</text>
+<text x="1453.9" y="482.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT</text>
+<text x="1632" y="482.25" text-anchor="end" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#285da8" font-weight="700">PK</text>
+<polyline points="1191,494 1644,494" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="1204" y="516.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">created</text>
+<text x="1453.9" y="516.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT</text>
+<polyline points="1191,528 1644,528" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="1204" y="550.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">name</text>
+<text x="1453.9" y="550.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT</text>
+<polyline points="1191,562 1644,562" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="1204" y="584.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">phone</text>
+<text x="1453.9" y="584.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT</text>
+<polyline points="1191,596 1644,596" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="1204" y="618.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">address</text>
+<text x="1453.9" y="618.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT</text>
+<polyline points="1191,630 1644,630" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="1204" y="652.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">pickup_date</text>
+<text x="1453.9" y="652.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT</text>
+<polyline points="1191,664 1644,664" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="1204" y="686.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">slot</text>
+<text x="1453.9" y="686.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT</text>
+<polyline points="1191,698 1644,698" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="1204" y="720.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">items</text>
+<text x="1453.9" y="720.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT · JSON</text>
+<polyline points="1191,732 1644,732" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="1204" y="754.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">total</text>
+<text x="1453.9" y="754.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">INTEGER</text>
+<polyline points="1191,766 1644,766" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="1204" y="788.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">status</text>
+<text x="1453.9" y="788.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">INTEGER</text>
+<text x="1632" y="788.25" text-anchor="end" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">= 0</text>
+<polyline points="1191,800 1644,800" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="1204" y="822.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">user_phone</text>
+<text x="1453.9" y="822.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT</text>
+<text x="1632" y="822.25" text-anchor="end" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">NULL</text>
+<polyline points="1191,834 1644,834" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="1204" y="856.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">return_date</text>
+<text x="1453.9" y="856.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT</text>
+<text x="1632" y="856.25" text-anchor="end" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">NULL</text>
+<polyline points="1191,868 1644,868" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="1204" y="890.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">return_time</text>
+<text x="1453.9" y="890.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT</text>
+<text x="1632" y="890.25" text-anchor="end" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">NULL</text>
+<rect x="55" y="760" width="425" height="172" rx="8" fill="#ffffff" stroke="#c8d4e2" stroke-width="2"/>
+<rect x="55" y="760" width="425" height="38" rx="8" fill="#fff2d9" stroke="#c8d4e2" stroke-width="1"/>
+<text x="69" y="786.35" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="21" fill="#172b45" font-weight="700">auth_attempts</text>
+<text x="69" y="819.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c" font-weight="700">Поле</text>
+<text x="301.5" y="819.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c" font-weight="700">Тип</text>
+<text x="467" y="819.25" text-anchor="end" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c" font-weight="700">Ключ / условие</text>
+<polyline points="56,830 479,830" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="69" y="852.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">phone</text>
+<text x="301.5" y="852.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT</text>
+<polyline points="56,864 479,864" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="69" y="886.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">ip</text>
+<text x="301.5" y="886.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT</text>
+<polyline points="56,898 479,898" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="69" y="920.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">created</text>
+<text x="301.5" y="920.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">INTEGER</text>
+<rect x="640" y="760" width="400" height="240" rx="8" fill="#ffffff" stroke="#c8d4e2" stroke-width="2"/>
+<rect x="640" y="760" width="400" height="38" rx="8" fill="#fff2d9" stroke="#c8d4e2" stroke-width="1"/>
+<text x="654" y="786.35" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="21" fill="#172b45" font-weight="700">support_tickets</text>
+<text x="654" y="819.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c" font-weight="700">Поле</text>
+<text x="872.0" y="819.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c" font-weight="700">Тип</text>
+<text x="1027" y="819.25" text-anchor="end" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c" font-weight="700">Ключ / условие</text>
+<polyline points="641,830 1039,830" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="654" y="852.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">code</text>
+<text x="872.0" y="852.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT</text>
+<text x="1027" y="852.25" text-anchor="end" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#285da8" font-weight="700">PK</text>
+<polyline points="641,864 1039,864" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="654" y="886.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">created</text>
+<text x="872.0" y="886.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">INTEGER</text>
+<polyline points="641,898 1039,898" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="654" y="920.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">question</text>
+<text x="872.0" y="920.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT</text>
+<polyline points="641,932 1039,932" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="654" y="954.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">reply</text>
+<text x="872.0" y="954.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT</text>
+<text x="1027" y="954.25" text-anchor="end" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">= &#x27;&#x27;</text>
+<polyline points="641,966 1039,966" fill="none" stroke="#c8d4e2" stroke-width="1" stroke-linejoin="round"/>
+<text x="654" y="988.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45">ip_hash</text>
+<text x="872.0" y="988.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#50647c">TEXT</text>
+<rect x="55" y="1030" width="1590" height="92" rx="10" fill="#ffffff" stroke="#c8d4e2" stroke-width="1"/>
+<polyline points="77,1056 132,1056" fill="none" stroke="#285da8" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<text x="146" y="1061.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#50647c">Логическая связь, без SQL FOREIGN KEY</text>
+<text x="77" y="1096.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#50647c">PK — первичный ключ. NULL — поле допускает отсутствие значения. 0..* — любое число записей.</text>
+</svg>

@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1720" height="1650" viewBox="0 0 1720 1650" role="img">
+<title>FreshClean — процесс заказа и возврата</title><rect width="100%" height="100%" fill="#f4f7fb"/>
+<text x="44" y="55.90" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="34" fill="#172b45" font-weight="700">FreshClean — процесс заказа и возврата</text>
+<text x="45" y="86.65" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" fill="#50647c">Упрощённая BPMN-схема с дорожками участников и компонентов</text>
+<text x="45" y="135.05" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="23" fill="#172b45" font-weight="700">01   Оформление заказа</text>
+<rect x="45" y="155" width="1630" height="140" rx="0" fill="#e8f0fd" stroke="#c8d4e2" stroke-width="1"/>
+<rect x="45" y="155" width="155" height="140" rx="0" fill="#e0e9f4" stroke="#c8d4e2" stroke-width="1"/>
+<text x="122" y="231.65" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" fill="#172b45" font-weight="700">Клиент</text>
+<rect x="45" y="295" width="1630" height="140" rx="0" fill="#ffffff" stroke="#c8d4e2" stroke-width="1"/>
+<rect x="45" y="295" width="155" height="140" rx="0" fill="#e0e9f4" stroke="#c8d4e2" stroke-width="1"/>
+<text x="122" y="371.65" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" fill="#172b45" font-weight="700">Веб-интерфейс</text>
+<rect x="45" y="435" width="1630" height="140" rx="0" fill="#fff2d9" stroke="#c8d4e2" stroke-width="1"/>
+<rect x="45" y="435" width="155" height="140" rx="0" fill="#e0e9f4" stroke="#c8d4e2" stroke-width="1"/>
+<text x="122" y="511.65" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" fill="#172b45" font-weight="700">Сервер</text>
+<rect x="45" y="575" width="1630" height="140" rx="0" fill="#f0ebfb" stroke="#c8d4e2" stroke-width="1"/>
+<rect x="45" y="575" width="155" height="140" rx="0" fill="#e0e9f4" stroke="#c8d4e2" stroke-width="1"/>
+<text x="122" y="651.65" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" fill="#172b45" font-weight="700">SQLite</text>
+<polyline points="256,225 265,225" fill="none" stroke="#50647c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="265.00,225.00 255.14,229.88 255.14,220.12" fill="#50647c"/>
+<polyline points="425,225 440,225" fill="none" stroke="#50647c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="440.00,225.00 430.14,229.88 430.14,220.12" fill="#50647c"/>
+<polyline points="600,225 620,225" fill="none" stroke="#50647c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="620.00,225.00 610.14,229.88 610.14,220.12" fill="#50647c"/>
+<polyline points="780,225 800,225 800,365 805,365" fill="none" stroke="#50647c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="805.00,365.00 795.14,369.88 795.14,360.12" fill="#50647c"/>
+<polyline points="885,398 885,505 965,505" fill="none" stroke="#50647c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="965.00,505.00 955.14,509.88 955.14,500.12" fill="#50647c"/>
+<polyline points="1125,505 1164,505" fill="none" stroke="#50647c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1164.00,505.00 1154.14,509.88 1154.14,500.12" fill="#50647c"/>
+<polyline points="1190,531 1190,645 1265,645" fill="none" stroke="#50647c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1265.00,645.00 1255.14,649.88 1255.14,640.12" fill="#50647c"/>
+<polyline points="1425,645 1480,645 1480,538" fill="none" stroke="#50647c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1480.00,538.00 1484.88,547.86 1475.12,547.86" fill="#50647c"/>
+<polyline points="1480,472 1480,398" fill="none" stroke="#50647c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1480.00,398.00 1484.88,407.86 1475.12,407.86" fill="#50647c"/>
+<polyline points="1480,332 1480,258" fill="none" stroke="#50647c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1480.00,258.00 1484.88,267.86 1475.12,267.86" fill="#50647c"/>
+<polyline points="1560,225 1636,225" fill="none" stroke="#50647c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1636.00,225.00 1626.14,229.88 1626.14,220.12" fill="#50647c"/>
+<polyline points="1190,479 1190,427 1120,427 1120,398" fill="none" stroke="#285da8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1120.00,398.00 1124.88,407.86 1115.12,407.86" fill="#285da8"/>
+<polyline points="1040,365 1020,365 1020,170 345,170 345,192" fill="none" stroke="#285da8" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="345.00,192.00 340.12,182.14 349.88,182.14" fill="#285da8"/>
+<text x="880" y="190.25" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#285da8">Исправить данные</text>
+<ellipse cx="237.0" cy="225.0" rx="19.0" ry="19.0" fill="#ffffff" stroke="#22765e" stroke-width="2"/>
+<rect x="265.0" y="192" width="160" height="66" rx="10" fill="#ffffff" stroke="#285da8" stroke-width="2"/>
+<text x="345" y="220.07" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">Выбрать вещи</text>
+<text x="345" y="241.83" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">и адрес</text>
+<rect x="440.0" y="192" width="160" height="66" rx="10" fill="#ffffff" stroke="#285da8" stroke-width="2"/>
+<text x="520" y="220.07" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">Выбрать даты</text>
+<text x="520" y="241.83" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">и время</text>
+<rect x="620.0" y="192" width="160" height="66" rx="10" fill="#ffffff" stroke="#285da8" stroke-width="2"/>
+<text x="700" y="220.07" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">Подтвердить</text>
+<text x="700" y="241.83" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">заказ</text>
+<rect x="805.0" y="332" width="160" height="66" rx="10" fill="#ffffff" stroke="#285da8" stroke-width="2"/>
+<text x="885" y="360.07" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">Отправить</text>
+<text x="885" y="381.83" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">запрос</text>
+<rect x="1040.0" y="332" width="160" height="66" rx="10" fill="#ffffff" stroke="#285da8" stroke-width="2"/>
+<text x="1120" y="360.07" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">Показать</text>
+<text x="1120" y="381.83" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">ошибку</text>
+<rect x="965.0" y="472" width="160" height="66" rx="10" fill="#ffffff" stroke="#285da8" stroke-width="2"/>
+<text x="1045" y="500.07" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">Проверить</text>
+<text x="1045" y="521.83" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">данные</text>
+<polygon points="1190,479 1216,505 1190,531 1164,505" fill="#fff2d9" stroke="#986315" stroke-width="2"/>
+<text x="1190" y="512.35" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="21" fill="#986315" font-weight="700">×</text>
+<text x="1230" y="494.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#986315">Верно?</text>
+<text x="1205" y="570.25" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#285da8">Да</text>
+<text x="1155" y="449.25" text-anchor="end" font-family="Arial, DejaVu Sans, sans-serif" font-size="15" fill="#285da8">Нет</text>
+<rect x="1265.0" y="612" width="160" height="66" rx="10" fill="#f0ebfb" stroke="#655394" stroke-width="2"/>
+<text x="1345" y="640.07" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">Записать</text>
+<text x="1345" y="661.83" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">заказ</text>
+<rect x="1400.0" y="472" width="160" height="66" rx="10" fill="#ffffff" stroke="#285da8" stroke-width="2"/>
+<text x="1480" y="500.07" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">Вернуть код</text>
+<text x="1480" y="521.83" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">и сумму</text>
+<rect x="1400.0" y="332" width="160" height="66" rx="10" fill="#ffffff" stroke="#285da8" stroke-width="2"/>
+<text x="1480" y="360.07" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">Показать</text>
+<text x="1480" y="381.83" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">подтверждение</text>
+<rect x="1400.0" y="192" width="160" height="66" rx="10" fill="#ffffff" stroke="#285da8" stroke-width="2"/>
+<text x="1480" y="220.07" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">Получить</text>
+<text x="1480" y="241.83" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">код заказа</text>
+<ellipse cx="1655.0" cy="225.0" rx="19.0" ry="19.0" fill="#ffffff" stroke="#285da8" stroke-width="3"/>
+<text x="1655" y="230.95" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#285da8" font-weight="700">A</text>
+<text x="45" y="781.05" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="23" fill="#172b45" font-weight="700">02   Выполнение и обратная доставка</text>
+<rect x="45" y="800" width="1630" height="140" rx="0" fill="#e5f4ed" stroke="#c8d4e2" stroke-width="1"/>
+<rect x="45" y="800" width="155" height="140" rx="0" fill="#e0e9f4" stroke="#c8d4e2" stroke-width="1"/>
+<text x="122" y="876.65" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" fill="#172b45" font-weight="700">Оператор</text>
+<rect x="45" y="940" width="1630" height="140" rx="0" fill="#e8f0fd" stroke="#c8d4e2" stroke-width="1"/>
+<rect x="45" y="940" width="155" height="140" rx="0" fill="#e0e9f4" stroke="#c8d4e2" stroke-width="1"/>
+<text x="122" y="1016.65" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" fill="#172b45" font-weight="700">Курьер</text>
+<rect x="45" y="1080" width="1630" height="140" rx="0" fill="#ffffff" stroke="#c8d4e2" stroke-width="1"/>
+<rect x="45" y="1080" width="155" height="140" rx="0" fill="#e0e9f4" stroke="#c8d4e2" stroke-width="1"/>
+<text x="122" y="1156.65" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" fill="#172b45" font-weight="700">Химчистка</text>
+<rect x="45" y="1220" width="1630" height="140" rx="0" fill="#fff2d9" stroke="#c8d4e2" stroke-width="1"/>
+<rect x="45" y="1220" width="155" height="140" rx="0" fill="#e0e9f4" stroke="#c8d4e2" stroke-width="1"/>
+<text x="122" y="1296.65" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" fill="#172b45" font-weight="700">Сервер</text>
+<rect x="45" y="1360" width="1630" height="140" rx="0" fill="#f0ebfb" stroke="#c8d4e2" stroke-width="1"/>
+<rect x="45" y="1360" width="155" height="140" rx="0" fill="#e0e9f4" stroke="#c8d4e2" stroke-width="1"/>
+<text x="122" y="1436.65" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" fill="#172b45" font-weight="700">SQLite</text>
+<polyline points="256,870 265,870" fill="none" stroke="#50647c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="265.00,870.00 255.14,874.88 255.14,865.12" fill="#50647c"/>
+<polyline points="350,903 350,1010 445,1010" fill="none" stroke="#50647c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="445.00,1010.00 435.14,1014.88 435.14,1005.12" fill="#50647c"/>
+<polyline points="605,1010 610,1010 610,870 620,870" fill="none" stroke="#50647c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="620.00,870.00 610.14,874.88 610.14,865.12" fill="#50647c"/>
+<polyline points="700,903 700,1150 780,1150" fill="none" stroke="#50647c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="780.00,1150.00 770.14,1154.88 770.14,1145.12" fill="#50647c"/>
+<polyline points="930,1150 935,1150 935,870 940,870" fill="none" stroke="#50647c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="940.00,870.00 930.14,874.88 930.14,865.12" fill="#50647c"/>
+<polyline points="1030,903 1030,1010 1120,1010" fill="none" stroke="#50647c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1120.00,1010.00 1110.14,1014.88 1110.14,1005.12" fill="#50647c"/>
+<polyline points="1280,1010 1285,1010 1285,870 1295,870" fill="none" stroke="#50647c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1295.00,870.00 1285.14,874.88 1285.14,865.12" fill="#50647c"/>
+<polyline points="1370,903 1370,1290 1440,1290" fill="none" stroke="#50647c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1440.00,1290.00 1430.14,1294.88 1430.14,1285.12" fill="#50647c"/>
+<polyline points="1515,1323 1515,1397" fill="none" stroke="#50647c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1515.00,1397.00 1510.12,1387.14 1519.88,1387.14" fill="#50647c"/>
+<polyline points="1590,1430 1650,1430 1650,1309" fill="none" stroke="#50647c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1650.00,1309.00 1654.88,1318.86 1645.12,1318.86" fill="#50647c"/>
+<ellipse cx="237.0" cy="870.0" rx="19.0" ry="19.0" fill="#ffffff" stroke="#22765e" stroke-width="2"/>
+<text x="237" y="875.95" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#285da8" font-weight="700">A</text>
+<rect x="265.0" y="837" width="170" height="66" rx="10" fill="#e5f4ed" stroke="#22765e" stroke-width="2"/>
+<text x="350" y="865.07" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">Принять заказ,</text>
+<text x="350" y="886.83" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">назначить курьера</text>
+<rect x="445.0" y="977" width="160" height="66" rx="10" fill="#ffffff" stroke="#285da8" stroke-width="2"/>
+<text x="525" y="1005.07" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">Забрать</text>
+<text x="525" y="1026.83" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">вещи</text>
+<rect x="620.0" y="837" width="160" height="66" rx="10" fill="#e5f4ed" stroke="#22765e" stroke-width="2"/>
+<text x="700" y="865.07" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">Отметить</text>
+<text x="700" y="886.83" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">«В чистке»</text>
+<rect x="780.0" y="1117" width="150" height="66" rx="10" fill="#ffffff" stroke="#22765e" stroke-width="2"/>
+<text x="855" y="1145.07" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">Почистить</text>
+<text x="855" y="1166.83" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">вещи</text>
+<rect x="940.0" y="837" width="180" height="66" rx="10" fill="#e5f4ed" stroke="#22765e" stroke-width="2"/>
+<text x="1030" y="865.07" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">Отметить</text>
+<text x="1030" y="886.83" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">«Готов к доставке»</text>
+<rect x="1120.0" y="977" width="160" height="66" rx="10" fill="#ffffff" stroke="#285da8" stroke-width="2"/>
+<text x="1200" y="1005.07" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">Вернуть</text>
+<text x="1200" y="1026.83" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">вещи</text>
+<rect x="1295.0" y="837" width="150" height="66" rx="10" fill="#e5f4ed" stroke="#22765e" stroke-width="2"/>
+<text x="1370" y="865.07" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">Отметить</text>
+<text x="1370" y="886.83" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">«Доставлен»</text>
+<rect x="1440.0" y="1257" width="150" height="66" rx="10" fill="#ffffff" stroke="#285da8" stroke-width="2"/>
+<text x="1515" y="1285.07" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">Проверить</text>
+<text x="1515" y="1306.83" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">статус</text>
+<rect x="1440.0" y="1397" width="150" height="66" rx="10" fill="#f0ebfb" stroke="#655394" stroke-width="2"/>
+<text x="1515" y="1425.07" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">Сохранить</text>
+<text x="1515" y="1446.83" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#172b45" font-weight="700">статус</text>
+<ellipse cx="1650.0" cy="1290.0" rx="19.0" ry="19.0" fill="#ffffff" stroke="#285da8" stroke-width="3"/>
+<text x="45" y="1555.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#50647c">A — продолжение заказа. Каждое изменение статуса проходит через сервер и сохраняется в SQLite.</text>
+<text x="45" y="1590.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#50647c">Перед заказом клиент входит и заполняет профиль. Чистка и перевозка выполняются вне сайта.</text>
+</svg>

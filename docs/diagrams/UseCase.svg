@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1050" viewBox="0 0 1480 1050" role="img">
+<title>FreshClean — варианты использования</title><rect width="100%" height="100%" fill="#f4f7fb"/>
+<text x="44" y="55.90" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="34" fill="#172b45" font-weight="700">FreshClean — варианты использования</text>
+<text x="45" y="86.65" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" fill="#50647c">Действия клиента и оператора в пределах системы</text>
+<rect x="245" y="125" width="990" height="850" rx="14" fill="#ffffff" stroke="#c8d4e2" stroke-width="2"/>
+<text x="740" y="159.70" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="22" fill="#172b45" font-weight="700">Система FreshClean</text>
+<polyline points="162,540 307,205" fill="none" stroke="#50647c" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="162,540 307,290" fill="none" stroke="#50647c" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="162,540 307,375" fill="none" stroke="#50647c" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="162,540 307,460" fill="none" stroke="#50647c" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="162,540 307,545" fill="none" stroke="#50647c" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="162,540 307,630" fill="none" stroke="#50647c" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="162,540 307,715" fill="none" stroke="#50647c" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="162,540 307,800" fill="none" stroke="#50647c" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="162,540 307,885" fill="none" stroke="#50647c" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1318,540 1173,265" fill="none" stroke="#50647c" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1318,540 1173,420" fill="none" stroke="#50647c" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1318,540 1173,575" fill="none" stroke="#50647c" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1318,540 1173,730" fill="none" stroke="#50647c" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1318,540 1173,885" fill="none" stroke="#50647c" stroke-width="1" stroke-linejoin="round"/>
+<ellipse cx="512.0" cy="205.0" rx="205.0" ry="31.0" fill="#e8f0fd" stroke="#285da8" stroke-width="2"/>
+<text x="512" y="211.30" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="18" fill="#172b45" font-weight="700">Зарегистрироваться</text>
+<ellipse cx="512.0" cy="290.0" rx="205.0" ry="31.0" fill="#e8f0fd" stroke="#285da8" stroke-width="2"/>
+<text x="512" y="296.30" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="18" fill="#172b45" font-weight="700">Войти в аккаунт</text>
+<ellipse cx="512.0" cy="375.0" rx="205.0" ry="31.0" fill="#e8f0fd" stroke="#285da8" stroke-width="2"/>
+<text x="512" y="381.30" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="18" fill="#172b45" font-weight="700">Выйти из аккаунта</text>
+<ellipse cx="512.0" cy="460.0" rx="205.0" ry="31.0" fill="#e8f0fd" stroke="#285da8" stroke-width="2"/>
+<text x="512" y="466.30" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="18" fill="#172b45" font-weight="700">Управлять профилем и адресами</text>
+<ellipse cx="512.0" cy="545.0" rx="205.0" ry="31.0" fill="#e8f0fd" stroke="#285da8" stroke-width="2"/>
+<text x="512" y="551.30" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="18" fill="#172b45" font-weight="700">Рассчитать стоимость</text>
+<ellipse cx="512.0" cy="630.0" rx="205.0" ry="31.0" fill="#e8f0fd" stroke="#285da8" stroke-width="2"/>
+<text x="512" y="636.30" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="18" fill="#172b45" font-weight="700">Оформить заказ и выбрать доставку</text>
+<ellipse cx="512.0" cy="715.0" rx="205.0" ry="31.0" fill="#e8f0fd" stroke="#285da8" stroke-width="2"/>
+<text x="512" y="721.30" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="18" fill="#172b45" font-weight="700">Просмотреть свои заказы</text>
+<ellipse cx="512.0" cy="800.0" rx="205.0" ry="31.0" fill="#e8f0fd" stroke="#285da8" stroke-width="2"/>
+<text x="512" y="806.30" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="18" fill="#172b45" font-weight="700">Отправить обращение</text>
+<ellipse cx="512.0" cy="885.0" rx="205.0" ry="31.0" fill="#e8f0fd" stroke="#285da8" stroke-width="2"/>
+<text x="512" y="891.30" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="18" fill="#172b45" font-weight="700">Прочитать ответ по коду</text>
+<ellipse cx="968.0" cy="265.0" rx="205.0" ry="31.0" fill="#e5f4ed" stroke="#22765e" stroke-width="2"/>
+<text x="968" y="271.30" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="18" fill="#172b45" font-weight="700">Войти в панель</text>
+<ellipse cx="968.0" cy="420.0" rx="205.0" ry="31.0" fill="#e5f4ed" stroke="#22765e" stroke-width="2"/>
+<text x="968" y="426.30" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="18" fill="#172b45" font-weight="700">Просмотреть заказы</text>
+<ellipse cx="968.0" cy="575.0" rx="205.0" ry="31.0" fill="#e5f4ed" stroke="#22765e" stroke-width="2"/>
+<text x="968" y="581.30" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="18" fill="#172b45" font-weight="700">Изменить статус заказа</text>
+<ellipse cx="968.0" cy="730.0" rx="205.0" ry="31.0" fill="#e5f4ed" stroke="#22765e" stroke-width="2"/>
+<text x="968" y="736.30" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="18" fill="#172b45" font-weight="700">Просмотреть обращения</text>
+<ellipse cx="968.0" cy="885.0" rx="205.0" ry="31.0" fill="#e5f4ed" stroke="#22765e" stroke-width="2"/>
+<text x="968" y="891.30" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="18" fill="#172b45" font-weight="700">Ответить на обращение</text>
+<ellipse cx="130.0" cy="499.0" rx="19.0" ry="19.0" fill="#ffffff" stroke="#172b45" stroke-width="2"/>
+<polyline points="130,518 130,572 102,610" fill="none" stroke="#172b45" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="130,572 158,610" fill="none" stroke="#172b45" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="98,540 162,540" fill="none" stroke="#172b45" stroke-width="3" stroke-linejoin="round"/>
+<text x="130" y="645.35" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="21" fill="#172b45" font-weight="700">Клиент</text>
+<ellipse cx="1350.0" cy="499.0" rx="19.0" ry="19.0" fill="#ffffff" stroke="#172b45" stroke-width="2"/>
+<polyline points="1350,518 1350,572 1322,610" fill="none" stroke="#172b45" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1350,572 1378,610" fill="none" stroke="#172b45" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1318,540 1382,540" fill="none" stroke="#172b45" stroke-width="3" stroke-linejoin="round"/>
+<text x="1350" y="645.35" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="21" fill="#172b45" font-weight="700">Оператор</text>
+<text x="45" y="1015.95" text-anchor="start" font-family="Arial, DejaVu Sans, sans-serif" font-size="17" fill="#50647c">Линии связывают участников с доступными им действиями.</text>
+</svg>
