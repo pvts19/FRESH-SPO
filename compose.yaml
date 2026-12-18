@@ -1,0 +1,14 @@
+services:
+  freshclean:
+    build: .
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-freshclean-local}
+      COOKIE_SECURE: ${COOKIE_SECURE:-0}
+      HOTLINE_PHONE: ${HOTLINE_PHONE:-}
+    volumes:
+      - orders:/data
+    restart: unless-stopped
+volumes:
+  orders:

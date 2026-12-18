@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>FreshClean — химчистка с доставкой</title>
+  <meta name="description" content="Закажите химчистку одежды с курьером. Выберите вещи, узнайте стоимость и отследите заказ онлайн.">
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+  <script src="/auth.js" defer></script>
+  <script src="/profile.js" defer></script>
+  <script src="/support.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/" aria-label="FreshClean, главная"><img src="/mark.svg" alt="" width="42" height="42"><span>FreshClean<span class="brand-dot">.</span></span></a>
+      <nav class="desktop-nav" aria-label="Основная навигация">
+        <a href="#services">Услуги и цены</a>
+        <a href="#how">Как это работает</a>
+        <button class="text-button track-trigger" type="button">Мои заказы</button>
+        <button class="text-button hotline-trigger compact-support" type="button">Поддержка</button>
+      </nav>
+      <button class="header-hotline hotline-trigger" type="button"><span class="phone-symbol" aria-hidden="true">☎</span><span><small data-hotline-label>Горячая линия · демо</small><strong data-hotline>+7 (800) 000-00-00</strong></span></button>
+      <div class="header-account">
+        <button class="button button-small auth-trigger header-auth" type="button">Войти / Регистрация</button>
+        <button class="outline header-logout" type="button" hidden>Выйти</button>
+      </div>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    </div>
+    <nav class="mobile-nav" aria-label="Мобильная навигация" hidden>
+      <a href="#services">Услуги и цены</a><a href="#how">Как это работает</a>
+      <button class="text-button track-trigger" type="button">Мои заказы</button>
+      <button class="text-button hotline-trigger" type="button">Горячая линия и поддержка</button>
+    </nav>
+  </header>
+  <main>
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="spark">✦</span> Химчистка с доставкой</div>
+        <h1 id="hero-title">Чистые вещи.<br><span>Больше времени.</span></h1>
+        <p>Заберём одежду, бережно почистим и привезём обратно. Закажите химчистку прямо из дома.</p>
+        <div class="hero-actions">
+          <a class="button" href="#services">Рассчитать стоимость</a>
+          <a class="sub-link" href="#how">Как это работает</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="/hero.jpg" alt="Свежая одежда на вешалках в светлой студии">
+        <div class="photo-badge"><span class="badge-icon" data-icon="truck"></span><span><strong>Доставка на дом</strong><small>В удобное время</small></span></div>
+      </div>
+    </section>
+    <div class="shell benefits" aria-label="Преимущества сервиса">
+      <div><span class="benefit-icon" data-icon="calendar"></span><span>Удобное время</span></div>
+      <div><span class="benefit-icon" data-icon="shield"></span><span>Бережный уход</span></div>
+      <div><span class="benefit-icon" data-icon="receipt"></span><span>Понятные цены</span></div>
+    </div>
+    <section id="services" class="shell services">
+      <div class="section-head">
+        <div><div class="kicker">КАТАЛОГ УСЛУГ</div><h2>Что нужно почистить?</h2></div>
+        <p>Выберите количество вещей, и стоимость рассчитается автоматически.</p>
+      </div>
+      <div id="catalog" class="catalog" aria-live="polite"><p>Загружаем каталог…</p></div>
+      <div class="order-summary">
+        <div><span class="summary-label">Ваш заказ</span><strong id="summary-count">0 вещей</strong></div>
+        <div class="summary-price"><span class="summary-label">Предварительная стоимость</span><strong id="summary-total">0 ₽</strong></div>
+        <button id="checkout" class="button" disabled type="button">Оформить заказ</button>
+      </div>
+    </section>
+    <section id="how" class="how">
+      <div class="shell">
+        <div class="kicker">ПРОЦЕСС</div><h2>Как это работает</h2>
+        <div class="steps">
+          <article><span class="step-icon" data-icon="bag"></span><small>01</small><h3>Выберите вещи</h3><p>Добавьте одежду в калькулятор и оформите заявку.</p></article>
+          <article><span class="step-icon" data-icon="truck"></span><small>02</small><h3>Передайте курьеру</h3><p>Укажите адрес и удобное время для передачи.</p></article>
+          <article><span class="step-icon" data-icon="sparkles"></span><small>03</small><h3>Мы почистим</h3><p>Подберём способ чистки с учётом типа ткани.</p></article>
+          <article><span class="step-icon" data-icon="home"></span><small>04</small><h3>Получите вещи</h3><p>Курьер привезёт чистые вещи по вашему адресу.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="shell closing"><div><h2>Готовы освежить гардероб?</h2><p>Выберите вещи и оформите заказ за пару минут.</p></div><a class="button" href="#services">Выбрать услуги</a></section>
+    <section class="shell contact-strip" aria-labelledby="contact-title">
+      <div><div class="kicker">ПОДДЕРЖКА</div><h2 id="contact-title">Остались вопросы?</h2>
+      <p>Уточните детали заказа или доставки у оператора.</p>
+      <button class="contact-number hotline-trigger" type="button" data-hotline>+7 (800) 000-00-00</button>
+      <small class="hotline-note">Демонстрационный номер</small></div>
+      <button class="button hotline-trigger" type="button">Связаться с поддержкой</button>
+    </section>
+  </main>
+  <footer><div class="shell footer-inner"><a class="brand" href="/"><img src="/mark.svg" alt="" width="36" height="36"><span>FreshClean<span class="brand-dot">.</span></span></a><span>Химчистка с доставкой</span><a href="/admin">Панель оператора</a></div></footer>
+  <dialog id="modal"><div class="dialog-inner"><button class="close" type="button" aria-label="Закрыть">×</button><div id="modal-content"></div></div></dialog>
+  <div id="toast" role="status" class="toast" hidden></div>
+</body>
+</html>

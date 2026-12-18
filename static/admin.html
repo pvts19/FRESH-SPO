@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>FreshClean — панель оператора</title>
+<link rel="icon" href="/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css"><script src="/admin.js" defer></script></head>
+<body><header class="site-header"><div class="shell header-inner"><a class="brand" href="/"><img src="/mark.svg" alt="" width="42" height="42"><span>FreshClean<span class="brand-dot">.</span></span></a><a class="outline" href="/">На сайт</a></div></header>
+<main class="shell admin"><h2>Панель оператора</h2><p class="service-price">Управление заказами и статусами</p>
+<form id="login" class="form-grid" style="margin-top:20px"><label>Пароль оператора<input type="password" name="password" required autocomplete="current-password"></label><p class="error" role="alert" hidden></p><button class="button" type="submit">Войти</button></form>
+<section id="orders" hidden><div class="admin-top" style="margin-top:25px"><h3>Заказы</h3><div><button id="refresh" class="outline">Обновить</button> <button id="logout" class="outline">Выйти</button></div></div><p id="admin-error" class="error" role="alert" hidden></p><div id="order-list"></div><h3 class="ticket-heading">Обращения в поддержку</h3><div id="ticket-list"></div></section>
+</main></body></html>
